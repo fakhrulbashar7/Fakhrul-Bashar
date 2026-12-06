@@ -1,0 +1,6 @@
+{
+  "name": "Bashar AI Studio",
+  "description": "Building Digital Experiences That Matters. AI-powered advertising, website development, social media growth, and digital business solutions.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
